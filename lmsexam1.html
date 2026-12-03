@@ -1,0 +1,103 @@
+REGESTER NUMBER : 2600032369
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Activity Management Portal</title>
+</head>
+
+<body>
+      <header>
+        <h1>Student Activity Management Portal</h1>
+        <p>Welcome to University Activities</p>
+    </header>
+       <nav>
+        <a href="#home">Home</a> |
+        <a href="#events">Events</a> |
+        <a href="#register">Register</a>
+    </nav>
+        <main>
+               <section id="home">
+            <h2>Welcome Students</h2>
+            <p>
+                Explore university events and participate
+                in different activities.
+            </p>
+        </section>
+                <section id="events">
+            <h2>Upcoming Events</h2>
+            <article>
+                <h3>Technical Fest</h3>
+                <p>Date: 25 November 2026</p>
+                <p>Explore technical skills and projects.</p>
+            </article>
+            <article>
+                <h3>Sports Day</h3>
+                <p>Date: 28 November 2026</p>
+                <p>Participate in various sports activities.</p>
+            </article>
+            <article>
+                <h3>Cultural Fest</h3>
+                <p>Date: 2 December 2026</p>
+                <p>Enjoy music, dance and cultural programs.</p>
+            </article>
+        </section>
+        <!-- Aside -->
+        <aside>
+            <h3>Important Notice</h3>
+            <p>Students must register before the event date.</p>
+        </aside>
+           <section id="register">
+            <h2>Student Registration Form</h2>
+            <form>
+                <label for="name">Student Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+                <label for="roll">Roll Number:</label>
+                <input type="text" id="roll" name="roll" required>
+                <br><br>
+                <label for="branch">Select Branch:</label>
+                <select id="branch" name="branch">
+                    <option value="">Select Branch</option>
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                    <option value="MECH">MECH</option>
+                </select>
+                <br><br>
+                <p>Gender:</p>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+                <br><br>
+                <p>Select Activities:</p>
+                <input type="checkbox" id="sports" name="activity" value="Sports">
+                <label for="sports">Sports</label>
+                <input type="checkbox" id="cultural" name="activity" value="Cultural">
+                <label for="cultural">Cultural</label>
+                <input type="checkbox" id="technical" name="activity" value="Technical">
+                <label for="technical">Technical</label>
+                <br><br>
+                <label for="message">Comments:</label>
+                <br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+                <br><br>
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 University Student Activity Portal</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment</title>
+</head>
+<body>
+
+    <header>
+        <h1>CityCare Hospital</h1>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointment</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="services">
+            <h2>Hospital Services</h2>
+            <article>
+                <h3>Emergency Care</h3>
+                <p>24/7 Emergency Services.</p>
+            </article>
+            <article>
+                <h3>Cardiology</h3>
+                <p>Heart Care Services.</p>
+            </article>
+            <article>
+                <h3>Paediatrics</h3>
+                <p>Child Healthcare Services.</p>
+            </article>
+        </section>
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+            <article>
+                <h3>Dr. Ananya Rao</h3>
+                <p>Cardiologist</p>
+           </article>
+            <article>
+                <h3>Dr. Rahul Mehta</h3>
+                <p>Paediatrician</p>
+            </article>
+        </section>
+        <section id="appointment">
+            <h2>Patient Appointment Form</h2>
+            <form action="#" method="post">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                       name="name" required minlength="2">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       name="email" required>
+                <br><br>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone"
+                       name="phone" required
+                       pattern="[0-9+() -]{7,20}">
+                <br><br>
+                <label for="date">Appointment Date:</label>
+                <input type="date" id="date"
+                       name="date" required>
+                <br><br>
+                <label for="department">Department:</label>
+                <select id="department"
+                        name="department" required>
+                    <option value="">Select Department</option>
+                    <option>Cardiology</option>
+                    <option>Paediatrics</option>
+                    <option>Emergency</option>
+                </select>
+                <br><br>
+                <button type="submit">
+                    Book Appointment
+                </button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>CityCare Hospital</p>
+        <p>Contact: 00000 00000</p>
+    </footer>
+</body>
+</html>
